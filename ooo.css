@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#headline{
+  font-size: 25px;
+  text-align: center;
+  color: white;
+  font-weight: center;
+  background-color: rgb(4, 4, 58);
+  font-variant: bold;
+  padding-bottom: 40px;
+  padding-top: 40px;
+  
+}
+
+#owl{
+    background-color: whitesmoke;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center ;   
+    font-size: 20px;
+    margin-left:100px ;
+    margin-right:100px ;
+}
+
+#outer{
+    background-color: lightskyblue;
+    text-align: center;
+    margin-left:100px ;
+    margin-right:100px ;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+   }
+   #inner{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+   }
+   #innerin{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top: 10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 20px;
+    padding-bottom: 20px;
+   }
+
+#ouu{
+    background-color: rgb(251, 251, 130);
+    text-align: center;
+    font-size: bold;
+    margin-top:10px;
+    margin-left:100px ;
+    margin-right:100px ;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+#in{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: bold;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#yo{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top:10px;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#uuu{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#ooo{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#iii{
+    background-color: rgb(255, 255, 255);
+    text-align: center; 
+    margin-top:10px; 
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#inio{
+    background-color: rgb(1, 1, 39);
+    text-align: center;
+    color: white;
+    margin-top: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#p{
+    background-color: rgb(145, 93, 132);
+    text-align: center;
+    font-size: bold;
+    margin-top:10px;
+    margin-left:100px ;
+    margin-right:100px ;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+#a{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: bold;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#b{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top:10px;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#c{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
+#I{
+    background-color: rgb(121, 179, 99);
+    text-align: center;
+    font-size: bold;
+    margin-top:10px;
+    margin-left:100px ;
+    margin-right:100px ;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+}
+#D{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    font-size: bold;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#E{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top:10px;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+#F{
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    margin-top:10px;
+    margin-left:200px ;
+    margin-right:200px ;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
